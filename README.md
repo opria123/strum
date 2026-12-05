@@ -147,7 +147,7 @@ python scripts/eval_benchmark.py \
 ### Installation
 
 ```bash
-git clone https://github.com/oprialopez/strum.git
+git clone https://github.com/opria123/strum.git
 cd strum
 python -m venv .venv && source .venv/bin/activate
 pip install -e .
